@@ -132,7 +132,8 @@ servers (commercial and non-commercial ones). You may also show them in videos, 
 
 The ideas and the design of BetterNether are human-made: we come up with the concepts, guide every design decision and implement the code. We use agentic AI as a tool for the following tasks:
 
-- tooling and automation,
+- tooling and automation (including issue monitoring and commit message writing; our changelogs are automatically derived from the commit messages),
+- some of our replies to GitHub issues (these are labeled with "Written by 🤖 Wunder-Bot"),
 - code review,
 - proofreading and writing documentation (code comments and this README),
 - boilerplate work, including migrating the codebase to new Minecraft versions,
